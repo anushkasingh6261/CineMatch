@@ -39,7 +39,7 @@ CineMatch is a content-based movie recommendation web application developed usin
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/anushkasingh6261/CineMatch.git
+https://github.com/anushkasingh6261/CineMatch.git
 ```
 
 **2. Navigate to the project folder**
