@@ -17,6 +17,26 @@ CineMatch is a content-based movie recommendation web application developed usin
 - 📊 **Dashboard:** Explore statistics such as total movies and unique genres.
 - 💜 **Interactive UI:** Enjoy an attractive dark-themed interface.
 
+## 📸 Application Screenshots
+
+### 🏠 Home & Movie Dashboard
+![CineMatch Home](screenshots/home.png)
+
+### 🎭 Explore by Genre
+![Explore by Genre](screenshots/genre.png)
+
+### 🎬 Find Your Next Movie
+![Movie Selection](screenshots/movie-selection.png)
+
+### 💜 Movie Recommendations
+![Movie Recommendations](screenshots/recommendations.png)
+
+### 🎲 Surprise Me
+![Surprise Me](screenshots/surprise-me.png)
+
+### 🍿 More Movie Recommendations
+![More Recommendations](screenshots/more-recommendations.png)
+
 ## 🛠️ Technologies Used
 
 - Python
