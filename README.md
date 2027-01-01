@@ -2,20 +2,20 @@
 
 **Where every movie finds its match. ✨**
 
-CineMatch is a content-based movie recommendation web application built using Python and Streamlit. It recommends movies similar to the user's selected movie using TF-IDF vectorization and cosine similarity.
+CineMatch is a content-based movie recommendation web application developed using Python and Streamlit. It recommends movies similar to the user's selected movie using TF-IDF Vectorization and Cosine Similarity.
 
 ## 🚀 Live Demo
 
-[Click here to explore CineMatch](YOUR_STREAMLIT_APP_LINK)
+[🎬 Try CineMatch](YOUR_STREAMLIT_APP_LINK)
 
 ## ✨ Features
 
 - 🎥 **Movie Recommendations:** Get similar movie recommendations based on your selected movie.
 - 🎲 **Surprise Me:** Discover a random movie and explore its recommendations.
-- 🎭 **Explore by Genre:** Browse movies based on different genres.
-- 🖼️ **Movie Posters:** View movie posters alongside movie details.
-- 📊 **Dashboard:** Explore movie statistics, including total movies and unique genres.
-- 💜 **Interactive UI:** Enjoy a visually appealing dark-themed interface.
+- 🎭 **Explore by Genre:** Browse movies across different genres.
+- 🖼️ **Movie Posters:** View movie posters along with movie details.
+- 📊 **Dashboard:** Explore statistics such as total movies and unique genres.
+- 💜 **Interactive UI:** Enjoy an attractive dark-themed interface.
 
 ## 🛠️ Technologies Used
 
@@ -30,31 +30,31 @@ CineMatch is a content-based movie recommendation web application built using Py
 ## ⚙️ How It Works
 
 1. Movie information is loaded from a preprocessed dataset.
-2. TF-IDF vectorization converts movie-related text into numerical features.
-3. Cosine similarity measures the similarity between movies.
-4. The application recommends movies with the highest similarity to the selected movie.
+2. TF-IDF Vectorization converts movie-related text into numerical features.
+3. Cosine Similarity measures similarity between movies.
+4. Movies with the highest similarity scores are recommended to the user.
 
 ## 💻 Run Locally
 
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
-https://github.com/anushkasingh6261/CineMatch/tree/main
+git clone https://github.com/anushkasingh6261/CineMatch.git
 ```
 
-Navigate to the project folder:
+**2. Navigate to the project folder**
 
 ```bash
 cd CineMatch
 ```
 
-Install dependencies:
+**3. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+**4. Run the application**
 
 ```bash
 streamlit run app.py
@@ -73,8 +73,17 @@ CineMatch/
 └── README.md
 ```
 
-## 👩‍💻 Author
+## 👩‍💻 About the Developer
 
-Created with ❤️ using Python and Streamlit.
+**Anushka Singh**
 
-**CineMatch – Discover your next favourite movie! 🍿**
+- GitHub: [@anushkasingh6261](https://github.com/anushkasingh6261)
+- Project Repository: [CineMatch](https://github.com/anushkasingh6261/CineMatch)
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
+**Made with ❤️ using Python and Streamlit.**
+
+*Discover your next favourite movie with CineMatch! 🍿*
