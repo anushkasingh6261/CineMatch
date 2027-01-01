@@ -6,7 +6,7 @@ CineMatch is a content-based movie recommendation web application developed usin
 
 ## 🚀 Live Demo
 
-[🎬 Try CineMatch](YOUR_STREAMLIT_APP_LINK)
+🎬 **[Click here to try CineMatch](https://cinematch-vbywzcgze6u8g6cyjmvtgw.streamlit.app/)**
 
 ## ✨ Features
 
@@ -79,11 +79,12 @@ CineMatch/
 
 - GitHub: [@anushkasingh6261](https://github.com/anushkasingh6261)
 - Project Repository: [CineMatch](https://github.com/anushkasingh6261/CineMatch)
+- Live Application: [CineMatch](https://cinematch-vbywzcgze6u8g6cyjmvtgw.streamlit.app/)
 
 ---
 
 ⭐ If you like this project, consider giving it a star!
 
-**Made with ❤️ using Python and Streamlit.**
+**Built with Python, powered by recommendations, and designed for movie lovers. 🎬✨**
 
 *Discover your next favourite movie with CineMatch! 🍿*
